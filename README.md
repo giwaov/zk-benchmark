@@ -44,7 +44,7 @@ The implementations of our Metamath proof checker in each of the above zkVMs can
 
 ## GPU support
 
-Out zkVMs that we are considering only Risc0, zkWASM, SP1 and Cairo provide GPU support. Still, we were only
+Our zkVMs that we are considering only Risc0, zkWASM, SP1 and Cairo provide GPU support. Still, we were only
 able to run Risc0, zkWASM, and SP1 with GPU support due to inter evolving code base for Cairo.
 
 ## Rust support
@@ -53,7 +53,7 @@ able to run Risc0, zkWASM, and SP1 with GPU support due to inter evolving code b
 able to develop and use a shared library for checking Metamath proofs, and thus the comparison among these 5 should be
 considered more precise, as they share most of the code. While in Cairo and Lurk we implemented the same program
 (a metamath checker), they were implemented independently of the rust code base and independent of each-other, so the
-comparison betwen them and the the other 5 should be taken with a grain of salt.
+comparison between them and the other 5 should be taken with a grain of salt.
 
 ## Versions of the zkVMs used
 
